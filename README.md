@@ -1,4 +1,4 @@
-# Structured Credit Risk Model
+# CLO Waterfall & Credit Risk Model
 
 Extends the CLO Waterfall project with a credit-risk pricing layer: given a CLO's tranche
 structure, what is the implied CDS spread for each tranche?
